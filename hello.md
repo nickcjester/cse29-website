@@ -6,4 +6,4 @@
 
 [nick](https://nickjester.netlify.app/)
 
-![rockt league map](https://liquipedia.net/rocketleague/Portal:Maps)
+![rockt league map](./507px-Forbidden_Temple.png)
