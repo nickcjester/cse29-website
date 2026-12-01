@@ -5,3 +5,5 @@
 ## Interesting buddy
 
 [nick](https://nickjester.netlify.app/)
+
+![rockt league map](https://liquipedia.net/rocketleague/Portal:Maps)
